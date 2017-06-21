@@ -3,8 +3,8 @@ In Lab 1 I have tried to know what are the Input datatypes and evaluating differ
 Some of the programs I executed are:
 
 Check whether a number is even or odd on prompting a user to enter a number:
-[Img]!(Python-Programming/Lab 1/Output Screenshots/Number Guess.png)
-Calculating perimeter and area of rectangle after getting length and breadth from a user:
+![](https://github.com/MadhuriGumma/Python-Programming/blob/master/Lab%201/Output%20Screenshots/OddorEven.png)
+d breadth from a user:
 
 Number guessing game where user has to guess a number between 1 to 10 and the user has to guess with 5 guesses.
 
