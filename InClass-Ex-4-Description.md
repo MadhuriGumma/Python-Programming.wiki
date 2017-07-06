@@ -8,6 +8,5 @@ The output for this is in the below screen shot:
 
 Source code:
 
-https://github.com/MadhuriGumma/Python-Programming/blob/master/InClass4/documentation/header_code.png
-
+![](https://github.com/MadhuriGumma/Python-Programming/blob/master/InClass4/documentation/header_code.png)
 
