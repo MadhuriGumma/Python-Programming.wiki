@@ -1,7 +1,7 @@
 Lab 7 is similar to that of ICE7 where I ahve read a file that contains some sentences and I have used the "**NLTK**" packages to get tokens, Pos-tagging and, Named entities and other operations and developed a summary by removing the repeated words and useless articles like "a,an and the". The screenshot below will give more insight into it. I have placed the text in a file called "my_data.txt"
 
 The function that I have performed on this are:
-1. Removing the unnecessary articles and tokenizing them:
+1. **Removing the unnecessary articles and tokenizing them:**
 
 
 removableWords = set(stopwords.words('english'))
@@ -11,7 +11,7 @@ for w in words_split:
     if w not in removableWords:
         usefulWords.append(w)
 
-2. Lemmetizing the words to get the verb form for it
+**2. Lemmetizing the words to get the verb form for it**
 
 list_values1=[]
 for i in usefulWords:
@@ -23,7 +23,7 @@ print ("****************************")
 print(list_values1)
 
 
-3. Pos-Tagging them to give which word belongs to what category of parts of speech:
+**3. Pos-Tagging them to give which word belongs to what category of parts of speech:**
 
 o=pos_tag(usefulWords)
 print("POS tagging:")
@@ -38,7 +38,7 @@ print("removing verbs:")
 print ("***********************")
 print(list_values2)
 
-4. Calculating the word frequency of usefulwords:
+**4. Calculating the word frequency of usefulwords:**
 
 import collections
 counter=collections.Counter(list_values2)
@@ -47,7 +47,7 @@ print ("***********************")
 print(counter)
 
 
-5. Summarizing the useful words:
+**5. Summarizing the useful words:**
 
 print("Summary:")
 print ("***********************")
