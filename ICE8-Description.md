@@ -4,6 +4,7 @@ In our case here we are generating names of 2 genders Boys and Girls with the he
 
 To generate names of babies we first built a map which takes "order and gender" as parameters. Once we know the gender we will choose which file to read data from or which file to take as input:
 
+
 def buildMap(order,gender):
     listOfNames = []
     if gender.lstrip() == 'b':
