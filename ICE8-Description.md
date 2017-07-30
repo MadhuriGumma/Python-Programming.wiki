@@ -38,26 +38,24 @@ Basing on the order the Map tries to find out a pattern that it can use. i.e. wh
 
 Then once a key is selected as starting char of name i.e., a or b or c.... so on, it checks for the next character to come.
 
-def getCharsForKey(key, map):
-    chars = map[key]
-    return chars
+
+    def getCharsForKey(key, map):
+      chars = map[key]
+      return chars
+
 
 After that it forms a list of all possible combinations that can come next and the character that has highest frequency is chosen next. if more than one char has same frequency of occurrence then it will form equal combinations for all of them.
 
 
-def generateNextChar(order,name, map):
-    chars = getCharsForKey(name[len(name) - order:len(name)], map)
-    #We build a list that contains every char that follows our key. The number of times they appear in the list
-    # depends on the number of times they apprear after our key.
-    listOfChars = []
-    charsMap = list(chars.items())
-    for (key, value) in charsMap:
-        for i in range(0, value):
-            listOfChars.append(key)
-    # Now that we have a list of candidate chars, we generate a random index to pick up a char. It's obvious that
-    #Chars with higher occurance have higher chance of being picked
-    randomIndex = random.randint(0, len(listOfChars) - 1)
-    selectedLetter = listOfChars[randomIndex]
+   def generateNextChar(order,name, map):
+      chars = getCharsForKey(name[len(name) - order:len(name)], map)
+      listOfChars = []
+      charsMap = list(chars.items())
+      for (key, value) in charsMap:
+          for i in range(0, value):
+              listOfChars.append(key)
+      randomIndex = random.randint(0, len(listOfChars) - 1)
+      selectedLetter = listOfChars[randomIndex]
     return selectedLetter
 
 
@@ -88,3 +86,14 @@ def generateNewNames(minLength, maxLlength, order,count, gender):
 
 
 We have used state transition of Markov in this process and inputvalidator and random packages to find a proper name, validate data and generate new names respectively.
+
+for the given input:
+
+![](https://github.com/MadhuriGumma/Python-Programming/blob/master/InClass%208/documentation/Input.png)
+
+the output is: 
+
+![](https://github.com/MadhuriGumma/Python-Programming/blob/master/InClass%208/documentation/output.png)
+
+
+I think the name "ardou" is best name that it has given which is out of pattern and far from probability of occurance.
